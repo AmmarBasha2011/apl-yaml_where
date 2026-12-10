@@ -1,20 +1,20 @@
 {
-  "name": "yaml_where",
-  "package": "yaml_where",
-  "version": "1.0.0",
-  "title": "مكتبة yaml_where للغة APL",
-  "description": "مكتبة yaml_where للغة APL. كلمات عربية للغة APL تلف حزمة yaml_where.",
-  "entry": "yaml_where_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yaml_where"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yaml_where"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yaml_where"
+ "name": "yaml_where",
+ "package": "yaml_where",
+ "version": "1.0.0",
+ "title": "مكتبة yaml_where للغة APL",
+ "description": "تحديد مواضع القيم داخل ملفات YAML بأسماء عربية: النطاقات والمسارات.",
+ "entry": "yaml_where_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yaml_where"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yaml_where"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yaml_where"
 }
